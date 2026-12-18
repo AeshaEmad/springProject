@@ -1,0 +1,111 @@
+### PRODUCTS
+
+### Get All Products
+GET http://localhost:8080/api/products
+
+### Get Product By ID
+GET http://localhost:8080/api/products/1
+
+### Create Product
+POST http://localhost:8080/api/products
+Content-Type: application/json
+
+{
+  "name": "HP Laptop Postman Test",
+  "price": 25000,
+  "stock": 10,
+  "categoryId": 1,
+  "supplierId": 5
+}
+
+### Update Product
+PUT http://localhost:8080/api/products/1
+Content-Type: application/json
+
+{
+  "name": "HP Laptop Postman Updated",
+  "price": 26000,
+  "stock": 10,
+  "categoryId": 1,
+  "supplierId": 5
+}
+
+### Sell Product
+POST http://localhost:8080/api/products/1/sell
+Content-Type: application/json
+
+{
+  "quantity": 2
+}
+
+### Restock Product
+POST http://localhost:8080/api/products/1/restock
+Content-Type: application/json
+
+{
+  "quantity": 5
+}
+
+### Delete Product
+DELETE http://localhost:8080/api/products/1
+
+
+### CATEGORIES
+
+### Get All Categories
+GET http://localhost:8080/api/categories
+
+### Get Category By ID
+GET http://localhost:8080/api/categories/1
+
+### Create Category
+POST http://localhost:8080/api/categories
+Content-Type: application/json
+
+{
+  "name": "pgones"
+}
+
+### Update Category
+PUT http://localhost:8080/api/categories/1
+Content-Type: application/json
+
+{
+  "name": "Gaming Laptops"
+}
+
+### Delete Category
+DELETE http://localhost:8080/api/categories/3
+
+
+### SUPPLIERS
+
+### Get All Suppliers
+GET http://localhost:8080/api/suppliers
+
+### Get Supplier By ID
+GET http://localhost:8080/api/suppliers/1
+
+### Create Supplier
+POST http://localhost:8080/api/suppliers
+Content-Type: application/json
+
+{
+  "name": "Tech World Supplier",
+  "city": "Cairo"
+}
+
+### Update Supplier
+PUT http://localhost:8080/api/suppliers/1
+Content-Type: application/json
+
+{
+  "name": "Tech World Updated",
+  "city": "Giza"
+}
+
+### Get Products By Supplier
+GET http://localhost:8080/api/suppliers/1/products
+
+### Delete Supplier
+DELETE http://localhost:8080/api/suppliers/3
